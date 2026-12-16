@@ -1,5 +1,5 @@
 
-name: Build MEMORIES APK
+name: Build Memories Android App
 
 on:
   workflow_dispatch:
